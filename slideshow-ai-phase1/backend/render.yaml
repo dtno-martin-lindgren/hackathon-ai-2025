@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: hackathon-ai-2025
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: GEMINI_API_KEY
+        sync: false
